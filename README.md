@@ -88,13 +88,4 @@ python app.py
 - AI-based Financial Insights
 - Company Comparison Module
 
-## Author
 
-**Mohan Kumar S**
-
-- B.Tech – Artificial Intelligence and Data Science
-- Panimalar Engineering College
-
-## License
-
-This project is developed for educational and learning purposes.
