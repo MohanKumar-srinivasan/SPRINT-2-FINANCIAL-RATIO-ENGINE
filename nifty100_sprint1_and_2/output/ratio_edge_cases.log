@@ -1,0 +1,24 @@
+Sprint 2 Day 13 — Ratio Edge Case Log
+Cross-check: engine-computed ROCE/ROE (latest fiscal year) vs companies.xlsx pre-computed values
+Anomaly threshold: >5.0% relative difference
+==========================================================================================
+
+[TCS] Tata Consultancy Services | FY2025 | metric=ROE | engine_value=14.71% | source_value=0.1471 | rel_diff=99.0% | category=FORMULA_DISCREPANCY | resolution=used engine value for analytics; source value shown for display only
+[NTPC] NTPC | FY2025 | metric=ROCE | engine_value=5.49% | source_value=6.4555 | rel_diff=17.6% | category=VERSION_DIFFERENCE | resolution=used engine value for analytics; source value shown for display only
+[NTPC] NTPC | FY2025 | metric=ROE | engine_value=4.51% | source_value=5.4436 | rel_diff=20.8% | category=VERSION_DIFFERENCE | resolution=used engine value for analytics; source value shown for display only
+[TATASTEEL] Tata Steel | FY2025 | metric=ROCE | engine_value=24.42% | source_value=30.2679 | rel_diff=23.9% | category=VERSION_DIFFERENCE | resolution=used engine value for analytics; source value shown for display only
+[TATASTEEL] Tata Steel | FY2025 | metric=ROE | engine_value=23.57% | source_value=30.883 | rel_diff=31.0% | category=FORMULA_DISCREPANCY | resolution=used engine value for analytics; source value shown for display only
+[ADANIPORTS] Adani Ports | FY2025 | metric=ROCE | engine_value=16.05% | source_value=18.5225 | rel_diff=15.4% | category=VERSION_DIFFERENCE | resolution=used engine value for analytics; source value shown for display only
+[ADANIPORTS] Adani Ports | FY2025 | metric=ROE | engine_value=18.79% | source_value=22.1437 | rel_diff=17.9% | category=VERSION_DIFFERENCE | resolution=used engine value for analytics; source value shown for display only
+[HAVELLS] Havells India | FY2025 | metric=ROCE | engine_value=12.83% | source_value=15.6796 | rel_diff=22.2% | category=VERSION_DIFFERENCE | resolution=used engine value for analytics; source value shown for display only
+[HAVELLS] Havells India | FY2025 | metric=ROE | engine_value=15.87% | source_value=20.607 | rel_diff=29.9% | category=VERSION_DIFFERENCE | resolution=used engine value for analytics; source value shown for display only
+[BEL] Bharat Electronics | FY2025 | metric=ROCE | engine_value=15.80% | source_value=20.8272 | rel_diff=31.9% | category=FORMULA_DISCREPANCY | resolution=used engine value for analytics; source value shown for display only
+[BEL] Bharat Electronics | FY2025 | metric=ROE | engine_value=20.75% | source_value=26.2772 | rel_diff=26.6% | category=VERSION_DIFFERENCE | resolution=used engine value for analytics; source value shown for display only
+[TRENT] Trent | FY2025 | metric=ROCE | engine_value=24.00% | source_value=27.0784 | rel_diff=12.8% | category=VERSION_DIFFERENCE | resolution=used engine value for analytics; source value shown for display only
+[TRENT] Trent | FY2025 | metric=ROE | engine_value=-7.91% | source_value=-9.378 | rel_diff=18.5% | category=VERSION_DIFFERENCE | resolution=used engine value for analytics; source value shown for display only
+[NAUKRI] Info Edge | FY2025 | metric=ROCE | engine_value=12.80% | source_value=16.6975 | rel_diff=30.4% | category=FORMULA_DISCREPANCY | resolution=used engine value for analytics; source value shown for display only
+[NAUKRI] Info Edge | FY2025 | metric=ROE | engine_value=13.31% | source_value=16.0407 | rel_diff=20.5% | category=VERSION_DIFFERENCE | resolution=used engine value for analytics; source value shown for display only
+[TATAPOWER] Tata Power | FY2025 | metric=ROCE | engine_value=13.95% | source_value=18.3812 | rel_diff=31.8% | category=FORMULA_DISCREPANCY | resolution=used engine value for analytics; source value shown for display only
+[TATAPOWER] Tata Power | FY2025 | metric=ROE | engine_value=13.88% | source_value=15.8711 | rel_diff=14.3% | category=VERSION_DIFFERENCE | resolution=used engine value for analytics; source value shown for display only
+
+Total anomalies logged: 17

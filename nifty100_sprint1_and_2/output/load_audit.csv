@@ -1,0 +1,11 @@
+table,source_files,rows_read,rows_loaded,rows_rejected,notes
+sectors,sectors.xlsx,24,24,0,
+companies,companies.xlsx,92,92,0,
+profit_and_loss,profit_and_loss.xlsx,1113,1113,0,
+balance_sheet,balance_sheet.xlsx,1149,1113,36,"36 duplicate (company,fy) rows collapsed — kept best-balancing row"
+cash_flow,cash_flow.xlsx,1035,1035,0,
+financial_ratios,financial_ratios.xlsx + shareholding_pattern.xlsx,1113,1113,0,
+stock_prices,stock_prices.xlsx,6072,6072,0,
+peer_groups,peer_groups.xlsx,123,123,0,
+documents,annual_reports.xlsx + credit_ratings.xlsx,541,541,0,
+pros_and_cons,pros_and_cons.xlsx,276,276,0,
